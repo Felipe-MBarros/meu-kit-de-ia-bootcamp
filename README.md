@@ -54,7 +54,8 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Qual é a tarefa: responder atendimentos recorrentes no ClassApp (redirecionar solicitações no canal errado e conduzir pedidos de transferência).
+Por que vale a pena: reduz o tempo digitando as mesmas explicações e garante que nenhuma etapa importante (como perguntar o motivo ou explicar o prazo do histórico) seja esquecida.
 
 ### Meus Atalhos
 
