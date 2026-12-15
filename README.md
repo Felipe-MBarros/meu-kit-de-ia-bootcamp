@@ -109,17 +109,62 @@ Sua solicitação foi registrada e será feita assim que possível, [1ª etapa: 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Atender a solicitação abaixo:
+"Boa tarde
+Gostaria de solicitar a transferência de [aluno] . "
+
+CONTEXTO
+Isto é uma solicitação de um cliente no suporte da secretaria da escola pelo classapp
+
+RECURSOS
+Atalho:
+CONTEXTO
+Estou escrevendo para um pai ou mãe de aluno que veio solicitar a transferência do aluno.
+
+INSTRUÇÃO
+Ajude a responder o conteúdo abaixo:
+Olá venho solicitar a transferência do aluno [nome do aluno], da série [série]. motivo: [informado/não informado]
+
+OBJETIVO
+Quero que a pessoa entenda que a solicitação já foi registrada para ser feita, que ele(a) será informado(a) assim que estiver pronta e que a definitiva(histórico) tem prazo de 30 a 60 dias após a provisória. 
+Divida também em duas etapas de resposta: 1ª etapa caso o motivo ainda não tenha sido informado e 2ª etapa caso o motivo já tenha sido informado e seja um motivo que pode ser reversível.
+
+FORMATO
+Entregue em mensagem no suporte classapp, com tom acolhedor, educado e claro.
+
+CONTEÚDO BASE
+Olá, [bom dia/boa tarde]!
+
+Sua solicitação foi registrada e será feita assim que possível, [1ª etapa: perguntar o motivo], [2ª etapa: resposta para motivo reversível/resposta para motivo não reversível].
+
+- Motivos não reversíveis: distância, mudança, aprovação em teste, ganho de bolsa, buscar cota em escola pública.
+
+LIMITES
+Não inventar prazos e não esquecer de perguntar o motivo.
+
+SUCESSO
+Verificar para qual cenário apresentado se adequa e pensar na resposta adaptada ao contexto.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="977" height="492" alt="image" src="https://github.com/user-attachments/assets/4e4ac26f-5ae4-412a-b1ef-a13452ca38a3" />
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Imagem 1:
+<img width="1017" height="606" alt="image" src="https://github.com/user-attachments/assets/03466a8b-a474-402b-9c3b-f1c412a80165" />
+
+Imagem 2:
+<img width="1007" height="728" alt="image" src="https://github.com/user-attachments/assets/49c9675e-e587-4ce3-aa18-7e2c74710554" />
+
+Imagem 3:
+<img width="903" height="726" alt="image" src="https://github.com/user-attachments/assets/dfc2b02d-96ef-466c-bdfb-42f775817ce7" />
+
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Sinto que após a conferência, já consigo otimizar bastante meu trabalho com essa demanda de atendimentos, melhorando a praticidade e podendo atender mais chamados de forma rápida e prática no meu dia a dia.
