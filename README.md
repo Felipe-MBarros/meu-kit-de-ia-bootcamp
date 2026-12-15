@@ -158,10 +158,9 @@ Antes de começar, mostre como pretende realizar essa tarefa.
 Imagem 1:
 <img width="1017" height="606" alt="image" src="https://github.com/user-attachments/assets/03466a8b-a474-402b-9c3b-f1c412a80165" />
 
-Imagem 2:
+Imagens 2 e 3:
 <img width="1007" height="728" alt="image" src="https://github.com/user-attachments/assets/49c9675e-e587-4ce3-aa18-7e2c74710554" />
 
-Imagem 3:
 <img width="903" height="726" alt="image" src="https://github.com/user-attachments/assets/dfc2b02d-96ef-466c-bdfb-42f775817ce7" />
 
 
