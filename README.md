@@ -59,14 +59,51 @@ Por que vale a pena: reduz o tempo digitando as mesmas explicações e garante q
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo de escrever e melhorar textos, da pasta prompts, mudando e ajustando para os diferentes contextos.
 
+Atalho 1:
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+CONTEXTO
+Estou escrevendo para um pai ou mãe de aluno que está enviando uma mensagem buscando atendimento, mas que enviou para o suporte errado no Classapp.
+
+INSTRUÇÃO
+Ajude a responder o conteúdo abaixo:
+[cole aqui a mensagem do responsável]
+
+OBJETIVO
+Quero que a pessoa entenda que acionou o suporte errado e deve falar com o suporte correto.
+
+FORMATO
+Entregue em mensagem curta, com tom acolhedor, educado e claro.
+
+CONTEÚDO BASE
+Olá! [bom dia/boa tarde]
+
+Para assuntos relacionados a [assunto], deve entrar em contato com o suporte [suporte correto].
 ```
 
+Atalho 2:
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+CONTEXTO
+Estou escrevendo para um pai ou mãe de aluno que veio solicitar a transferência do aluno.
+
+INSTRUÇÃO
+Ajude a responder o conteúdo abaixo:
+Olá venho solicitar a transferência do aluno [nome do aluno], da série [série]. motivo: [informado/não informado]
+
+OBJETIVO
+Quero que a pessoa entenda que a solicitação já foi registrada para ser feita, que ele(a) será informado(a) assim que estiver pronta e que a definitiva(histórico) tem prazo de 30 a 60 dias após a provisória. 
+Divida também em duas etapas de resposta: 1ª etapa caso o motivo ainda não tenha sido informado e 2ª etapa caso o motivo já tenha sido informado e seja um motivo que pode ser reversível.
+
+FORMATO
+Entregue em mensagem no suporte classapp, com tom acolhedor, educado e claro.
+
+CONTEÚDO BASE
+Olá, [bom dia/boa tarde]!
+
+Sua solicitação foi registrada e será feita assim que possível, [1ª etapa: perguntar o motivo], [2ª etapa: resposta para motivo reversível/resposta para motivo não reversível].
+
+- Motivos não reversíveis: distância, mudança, aprovação em teste, ganho de bolsa, buscar cota em escola pública.
 ```
 
 ### Minha Delegação
